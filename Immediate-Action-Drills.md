@@ -25,6 +25,7 @@ If possible, include a scenario for each task.  For example, "We might need to d
 * Disable VDI access
 * Drop VPN connection
 * Have a user change their password (communicate to the user w/o using email)
+* Rotate service account keys/tokens
 * Force a password reset
 * Create IOC in various tools
 * Gather SIEM events for (legal) forensics use
