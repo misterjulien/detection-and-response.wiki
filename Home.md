@@ -41,7 +41,7 @@ Each detection should have a unique identifier so that if/when a similar detecti
 # Operationalizing Detections
 ## Self-Service Alerts
 ## Automate that the Detections Still Work
-## Incident Tickets
+## [Incident Tickets](https://github.com/misterjulien/detection-and-response/wiki/Incident-Tickets)
 ## Detection Frequency
 ## Automatic Enrichment
 ## Source Control and Integrity
