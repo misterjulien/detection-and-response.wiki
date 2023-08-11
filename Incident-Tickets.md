@@ -29,20 +29,20 @@ There are a couple industry standard incident categories that get talked about a
 
 I like to categorize incidents (mostly) based on the component affected.  I find that it's less prone to mis-categorization.  These are some of the categories and example I find work best.
 * **Access**
-  * Sailpoint/Okta/AD requests
+    * Sailpoint/Okta/AD requests
 * **Account**
-  * Account compromise
-  * Account lockout
-  * Brute Force Access Behavior Detected Over 1d
-  * HSM key exported
-  * AWS/Azure/GCP - New Service Account Key Created
-  * New Account for Splunk Found
-  * Prod GCE access changed in Okta
-  * Service Account Permissions Changed
-  * Okta Admin Permissions Granted
-  * Okta MFA Bypass
-  * JAMF Admin/SuperAdmin Group Change
-  * New Service Account Created Without Admin
+    * Account compromise
+    * Account lockout
+    * Brute Force Access Behavior Detected Over 1d
+    * HSM key exported
+    * AWS/Azure/GCP - New Service Account Key Created
+    * New Account for Splunk Found
+    * Prod GCE access changed in Okta
+    * Service Account Permissions Changed
+    * Okta Admin Permissions Granted
+    * Okta MFA Bypass
+    * JAMF Admin/SuperAdmin Group Change
+    * New Service Account Created Without Admin
 * **Configuration**
   * Policy Or Configuration Change
   * AWS/Azure/GCP - Firewall Tag Added
