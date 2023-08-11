@@ -70,24 +70,36 @@ I like to categorize incidents (mostly) based on the component affected.  I find
 * * FireEye Nx
 * * Adware
 
-- What I like to use
-- 
-- Categories for non-incident/non-alert tickets
-- Categories security related, but non-incident tickets (hunting, red-team, phishing exercise, detection tuning etc)
-    - These could be broken up into operations, infrastructure, etc (secops - hunting, red-team; infra - detections, security automation)
+There are times where security team members will do more than just work alerts/incidents.  Here are some non-incident security categories and examples:
+* **Hunting** 
+* * Hunting activity
+* **Security Threat Intelligence** 
+* * Investigating something based on new intel
+* * Creating a new detection rule/correlation search/etc
+* **SIEM Alert Rule** 
+* * Index not receiving data
+* **Security Test**
+* * Phishing Exercise
+* * Pentest
+* * Red Team testing out something
 
-Closure Codes
+There are times when, for better or worse, security team members will do non-incident, non-security related work.  This might be something like password lockout details or finding some bit of information in logs (after-all, we are really good at looking through logs). 
+
+Note: Be careful naming your categories.  For example, my team once had a category of "Investigation" for when Legal/HR wanted us to gather information for their investigation.  This category turned into a catch-all, since practically every alert requires "investigation".
+
+
+## Closure Codes
 - What I like to use
 
-Description
+## Description
 - Make sure that this is used and has the info you need
 - Explicitly state the minimum info needed and have it spelled out somewhere.  (eg - a wiki that says what "incident start time" is; whether when the bad thing first happened vs when it was declared an incident or a ticket was created)
 
-Metrics
+## Metrics
 - Having the fields filled out means you can have better quality metrics.  And automate gathering metrics.
 - Make this another page all its own
 
-Problems/Opportunities:
+## Problems/Opportunities:
 - Making sure the fields get filled out and filled out correctly
 - QA on tickets (managers/supervisors don't do it and ticket quality can suffer)
 - Creating tickets for non-incident/non-alert stuff, like tuning detections, security questions from users, and non-security related things
