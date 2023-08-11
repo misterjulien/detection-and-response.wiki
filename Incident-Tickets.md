@@ -1,13 +1,13 @@
 # Incident Tickets
-Tickets are paperwork.  They're no fun to write.  Without them you can "move fast and break things", but with them you can slowly mature.  They're useful for compliance, audits, metrics, and more.
+Tickets are paperwork.  They're no fun to write.  Without them you can "move fast and break things", but good ticketing can help you get to that next level of maturity.  They're useful for compliance, audits, metrics, and more.
 
-Tickets can be created in a system like Jira or ServiceNow.  If you're on a tight budget, Excel can be used, but it's fraught with dangers.  (Too easy to change data, too easy to entirely delete data or the entire spreadsheet, etc)  Ideally, you'd want the ticketing system to tie into automation, but that's a discussion for another place.
+Tickets are usually created in a system like Jira or ServiceNow.  Although, if you're on a tight budget, Excel can be used, but it's fraught with dangers.  (Too easy to change data, too easy to entirely delete data or the entire spreadsheet, etc)  Ideally, you'd want the ticketing system to tie into automation, but that's a discussion for another place.
 
 ## Fields
 In your ticket you'll want at least the following fields:
 * Status - What status the alert/incident is in.
 * Category - The type of security incident.
-* Owner - The who the ticket is assigned to.
+* Owner - The person who the ticket is assigned to.
 * Incident Start - The date and time of when the bad thing happened (or started to happen).  This value isn't always known.
 * Analysis Start - The date and time when the security team started working (triage, investigation, etc) the alert.
 * Resolution Time - The date and time when the investigation ends (if nothing bad happened) or the time of resolution/return to normal (if something bad did happen).
@@ -21,75 +21,94 @@ Optional fields (These might be useful for some metrics or business insight, but
 Some of the fields I'm not real fond of are:
 * Severity - This can easily become too arbitrary depending on who determines the severity levels.  If you calculate the severity based on NIST SP 800-61 (functional impact, information impact, and recoverability), you might end up with essentially all alerts/incidents being a Low (for day-to-day incidents) or not knowing the actual severity until much later into the investigation.
 
+## Status
+I've found that a handful of simple status codes is the easiest to work with.  Pretty much something like **New**, **In Progress**, **Blocked**, and **Closed**.  It's not necessarily bad to add other statuses, but you'll want to make sure that they're useful and understood by those who assign the status.  For example, I've seen teams use **Resolved** along with **Closed**, but unless well-defined and understood, they could get used interchangeablely and it becomes a distinction without a difference.  I've also seen teams (well, in this case it was the ServiceNow app) use the IR stages in NIST SP 800-61 (preparation, detection, analysis, containment, eradication, recovery, post-incident), which is good for creating processes in Visio, but not as good for ticket status.  I've found that a lot of times containment, eradication, and recovery are rolled into one a single task, so again there's not a practical distinction.
+
 ## Categories
 There are a couple industry standard incident categories that get talked about a lot, but I steer clear of them.  [NIST SP 800-61](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf) has External/Removable media, Attrition, Web, Email, etc (which I find that an incident could easily fit in multiple of these categories) and [FIRST](https://www.first.org/resources/guides/csirt_case_classification.html) has Denial of Service, Forensics, Compromised Information, Unlawful Activity, Internal Hacking, External Hacking, Malware, etc (where only a few categories would be used for most incidents).
 
 I like to categorize incidents (mostly) based on the component affected.  I find that it's less prone to mis-categorization.  These are some of the categories and example I find work best.
 * **Access**
-* * Sailpoint/Okta/AD requests
+  * Sailpoint/Okta/AD requests
 * **Account**
-* * Account compromise
-* * Account lockout
-* * Brute Force Access Behavior Detected Over 1d
-* * HSM key exported
-* * AWS/Azure/GCP - New Service Account Key Created
-* * New Account for Splunk Found
-* * Prod GCE access changed in Okta
-* * Service Account Permissions Changed
-* * Okta Admin Permissions Granted
-* * Okta MFA Bypass
-* * JAMF Admin/SuperAdmin Group Change
-* * New Service Account Created Without Admin
+  * Account compromise
+  * Account lockout
+  * Brute Force Access Behavior Detected Over 1d
+  * HSM key exported
+  * AWS/Azure/GCP - New Service Account Key Created
+  * New Account for Splunk Found
+  * Prod GCE access changed in Okta
+  * Service Account Permissions Changed
+  * Okta Admin Permissions Granted
+  * Okta MFA Bypass
+  * JAMF Admin/SuperAdmin Group Change
+  * New Service Account Created Without Admin
 * **Configuration**
-* * Policy Or Configuration Change
-* * AWS/Azure/GCP - Firewall Tag Added
-* * App sign-in policy changed
+  * Policy Or Configuration Change
+  * AWS/Azure/GCP - Firewall Tag Added
+  * App sign-in policy changed
 * **External Request (Other Org/ISP)**
-* * Any request from an entity external to the company
+  * Any request from an entity external to the company
 * **Internal Request (HR/Legal)**
-* * Request from HR or Legal to investigate something
+  * Request from HR or Legal to investigate something
 * **Customer**
-* * Fraud with customer’s account
+  * Fraud with customer’s account
 * **Phishing**
-* * Reported email
+  * Reported email
 * **PII Leakage**
-* * Exposed PII
-* * Confidential Data Leakage
+  * Exposed PII
+  * Confidential Data Leakage
 * **Policy**
-* * VPN Connection from Non-Approved Location
-* * Lightbox Break Glass Access
-* * Emergency Break-Glass VPN Activity
+  * VPN Connection from Non-Approved Location
+  * Lightbox Break Glass Access
+  * Emergency Break-Glass VPN Activity
 * **Security Event - Misc**
-* * Any security event that does not fit in these Types.
+  * Any security event that does not fit in these Types.
 * **Stolen/Lost Device**
-* * Stolen laptop
-* * Lost laptop
+  * Stolen laptop
+  * Lost laptop
 * **Virus/Malware**
-* * CrowdStrike alert
-* * Cisco Firepower alert
-* * FireEye Nx
-* * Adware
+  * CrowdStrike alert
+  * Cisco Firepower alert
+  * FireEye Nx
+  * Adware
 
 There are times where security team members will do more than just work alerts/incidents.  Here are some non-incident security categories and examples:
 * **Hunting** 
-* * Hunting activity
+  * Hunting activity
 * **Security Threat Intelligence** 
-* * Investigating something based on new intel
-* * Creating a new detection rule/correlation search/etc
+  * Investigating something based on new intel
+  * Creating a new detection rule/correlation search/etc
 * **SIEM Alert Rule** 
-* * Index not receiving data
+  * Index not receiving data
 * **Security Test**
-* * Phishing Exercise
-* * Pentest
-* * Red Team testing out something
+  * Phishing Exercise
+  * Pentest
+  * Red Team testing out something
 
 There are times when, for better or worse, security team members will do non-incident, non-security related work.  This might be something like password lockout details or finding some bit of information in logs (after-all, we are really good at looking through logs). 
 
 Note: Be careful naming your categories.  For example, my team once had a category of "Investigation" for when Legal/HR wanted us to gather information for their investigation.  This category turned into a catch-all, since practically every alert requires "investigation".
 
-
 ## Closure Codes
-- What I like to use
+Announced Acceptable Action
+Blocked by Security Control
+Compromise
+Detection Sensor Error
+Duplicate
+Email - Legit
+Email - Spam/Marketing
+Email - Malicious
+Exercise/Network Defense Testing
+Information Provided Non-Incident
+IOC Pattern Error
+Lack of Information
+N/A - Non-Incident
+Policy Violation
+Reconnaissance
+Requested SOC Monitoring
+SIEM Configuration Error
+Unannounce Acceptable Action
 
 ## Description
 - Make sure that this is used and has the info you need
