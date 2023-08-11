@@ -91,24 +91,25 @@ There are times when, for better or worse, security team members will do non-inc
 Note: Be careful naming your categories.  For example, my team once had a category of "Investigation" for when Legal/HR wanted us to gather information for their investigation.  This category turned into a catch-all, since practically every alert requires "investigation".
 
 ## Closure Codes
-* Announced Acceptable Action
-* Blocked by Security Control
-* Compromise
-* Detection Sensor Error
-* Duplicate
-* Email - Legit
-* Email - Spam/Marketing
-* Email - Malicious
-* Exercise/Network Defense Testing
-* Information Provided Non-Incident
-* IOC Pattern Error
-* Lack of Information
-* N/A - Non-Incident
-* Policy Violation
-* Reconnaissance
-* Requested SOC Monitoring
-* SIEM Configuration Error
-* Unannounce Acceptable Action
+* Acceptable Action - Announced -
+* Acceptable Action - Unannounced -
+* Blocked by Security Control -
+* Compromise -
+* Duplicate - 
+* Email - Legit - 
+* Email - Spam/Marketing - 
+* Email - Malicious -
+* Error - Detection Logic - Errors in detection/search logic flagged something that was not a compromise event.
+* Error - Detection Sensor - One of our security tools (SIEM, EDR, etc) has flagged something that was not a compromise event.
+* Error - IOC Pattern - Error in internal or external threat feeds.  For example, IP address used for multiple legitimate uses but flagged as C2
+* Exercise/Network Defense Testing - 
+* Lack of Information - 
+* Non-Incident - Information Provided -
+* Non-Incident - N/A - 
+* Policy Violation -
+* Reconnaissance - 
+* Requested SOC Monitoring - 
+
 
 ## Description
 - Make sure that this is used and has the info you need
