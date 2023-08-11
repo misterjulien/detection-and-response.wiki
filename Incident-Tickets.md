@@ -5,21 +5,21 @@ Tickets are usually created in a system like Jira or ServiceNow.  Although, if y
 
 ## Fields
 In your ticket you'll want at least the following fields:
-* Status - What status the alert/incident is in.
-* Category - The type of security incident.
-* Owner - The person who the ticket is assigned to.
-* Incident Start - The date and time of when the bad thing happened (or started to happen).  This value isn't always known.
-* Analysis Start - The date and time when the security team started working (triage, investigation, etc) the alert.
-* Resolution Time - The date and time when the investigation ends (if nothing bad happened) or the time of resolution/return to normal (if something bad did happen).
-* Closure Code - The final determination of what the alert/incident is about. It's possible that more than one Closure Code could be used.  (eg - A workstation compromised leads to data loss.)  
-* Description - The details of what happened within the incident, including what the security did, and what other teams dids (possible remediation, etc)
+* **Status** - What status the alert/incident is in.
+* **Category** - The type of security incident.
+* **Owner** - The person who the ticket is assigned to.
+* **Incident Start** - The date and time of when the bad thing happened (or started to happen).  This value isn't always known.
+* **Analysis Start** - The date and time when the security team started working (triage, investigation, etc) the alert.
+* **Resolution Time** - The date and time when the investigation ends (if nothing bad happened) or the time of resolution/return to normal (if something bad did happen).
+* **Resolution** - The final determination of what the alert/incident is about. It's possible that more than one resolution could be used.  (eg - A workstation compromised leads to data loss.)  
+* **Description** - The details of what happened within the incident, including what the security did, and what other teams dids (possible remediation, etc)
 
 Optional fields (These might be useful for some metrics or business insight, but YMMV):
-* User/Device Affected - The user and/or device name(s) (laptop, server, router, etc) that were affected by the incident.  
-* Location - The location that the incident occurred. This could a physical location if it's something like a laptop, or a logical location if it's in the cloud.
+* **User/Device Affected** - The user and/or device name(s) (laptop, server, router, etc) that were affected by the incident.  
+* **Location** - The location that the incident occurred. This could a physical location if it's something like a laptop, or a logical location if it's in the cloud.
 
 Some of the fields I'm not real fond of are:
-* Severity - This can easily become too arbitrary depending on who determines the severity levels.  If you calculate the severity based on NIST SP 800-61 (functional impact, information impact, and recoverability), you might end up with essentially all alerts/incidents being a Low (for day-to-day incidents) or not knowing the actual severity until much later into the investigation.
+* **Severity** - This can easily become too arbitrary depending on who determines the severity levels.  If you calculate the severity based on NIST SP 800-61 (functional impact, information impact, and recoverability), you might end up with essentially all alerts/incidents being a Low (for day-to-day incidents) or not knowing the actual severity until much later into the investigation.
 
 ## Status
 I've found that a handful of simple status codes is the easiest to work with.  Pretty much something like **New**, **In Progress**, **Blocked**, and **Closed**.  It's not necessarily bad to add other statuses, but you'll want to make sure that they're useful and understood by those who assign the status.  For example, I've seen teams use **Resolved** along with **Closed**, but unless well-defined and understood, they could get used interchangeablely and it becomes a distinction without a difference.  I've also seen teams (well, in this case it was the ServiceNow app) use the IR stages in NIST SP 800-61 (preparation, detection, analysis, containment, eradication, recovery, post-incident), which is good for creating processes in Visio, but not as good for ticket status.  I've found that a lot of times containment, eradication, and recovery are rolled into one a single task, so again there's not a practical distinction.
@@ -90,25 +90,26 @@ There are times when, for better or worse, security team members will do non-inc
 
 Note: Be careful naming your categories.  For example, my team once had a category of "Investigation" for when Legal/HR wanted us to gather information for their investigation.  This category turned into a catch-all, since practically every alert requires "investigation".
 
-## Closure Codes
-* Acceptable Action - Announced -
-* Acceptable Action - Unannounced -
-* Blocked by Security Control -
-* Compromise -
-* Duplicate - 
-* Email - Legit - 
-* Email - Spam/Marketing - 
-* Email - Malicious -
-* Error - Detection Logic - Errors in detection/search logic flagged something that was not a compromise event.
-* Error - Detection Sensor - One of our security tools (SIEM, EDR, etc) has flagged something that was not a compromise event.
-* Error - IOC Pattern - Error in internal or external threat feeds.  For example, IP address used for multiple legitimate uses but flagged as C2
-* Exercise/Network Defense Testing - 
-* Lack of Information - 
-* Non-Incident - Information Provided -
-* Non-Incident - N/A - 
-* Policy Violation -
-* Reconnaissance - 
-* Requested SOC Monitoring - 
+## Resolution
+Many of these resolutions are from the work of [Desiree Sacher](https://dl.acm.org/doi/fullHtml/10.1145/3370084).
+
+* **Acceptable Action - Announced** - The action that caused to the detection to trigger was properly "announced", usually through means of a ticket or sending a message to the security team.  It's possible that these could get automated away if there was some logic between the SIEM and ticketing/communication system.
+* **Acceptable Action - Unannounced** - The action that caused to the detection to trigger was not "announced".  This could be from another team troubleshooting an issue, for example.  Or a ticket was not made for work that should have had a ticket.  Some of these would become "Acceptable Action - Announced" is proper tickets or communication was made beforehand.
+* **Blocked by Security Control** -  Any event where malicious activity was correctly identified by one security sensor but blocked by a security control (eg - WAF, software patch, etc). 
+* **Compromise** - Actual compromised asset which required a response from IR team and remediation action.
+* **Duplicate** - A ticket already exists for this alert.
+* **Email - Legit** - A reported email that was determined to be a legitimate email.
+* **Email - Spam/Marketing** - A reported email that was determined to be spam or marketing.
+* **Email - Malicious** - A reported email that was determined to be malicious.
+* **Error - Detection Logic** - Errors in detection/search logic flagged something that was not a compromise event.
+* **Error - Detection Sensor** - One of our security tools (SIEM, EDR, etc) has flagged something that was not a compromise event.
+* **Error - IOC Pattern** - Error in internal or external threat feeds.  For example, IP address used for multiple legitimate uses but flagged as C2
+* **Exercise/Network Defense Testing** - Known/planned testing of content (new, tuning, or other tool testing).  Reserved exclusively for internal security team member’s activity. (eg - Red Team, pen tests, etc)
+* **Lack of Information** - Any time when an alert has fired and, after careful analysis, it cannot be determined that anything malicious has occurred.  Use this when Detection Sensor Error, SIEM Configuration Error, and IOC Pattern Error have been ruled out.  As much as we don't like it, sometimes we just don't know what caused the action and we can't put more resources towards investigating it.
+* **Non-Incident - Information Provided** - Any situation where work is performed for someone or another team and the security team provides feedback/information, but the work is not related to a security issue.
+* **Non-Incident - N/A** - Any situation where a ticket is created and does not fit in any of the above outcomes.  If you get enough of these, you might want to create another resolution.
+* **Policy Violation** - Action that is not a compromise event, but is in violation of company policy.  It could also be improper usage behavior. 
+* **Reconnaissance** - This is any kind of scanning activity that is not from internal security teams.
 
 
 ## Description
