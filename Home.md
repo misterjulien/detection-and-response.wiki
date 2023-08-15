@@ -46,6 +46,6 @@ Each detection should have a unique identifier so that if/when a similar detecti
 ## Automatic Enrichment
 ## Source Control and Integrity
 
-## Metrics?
+## [Metrics](https://github.com/misterjulien/detection-and-response/wiki/Metrics)
 
 
