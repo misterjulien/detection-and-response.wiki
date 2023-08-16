@@ -1,4 +1,4 @@
-Many of the ideas and all the quotes below come from Andrew Jaquith's book _Security Metrics - Replacing Fear, Uncertainty, and Doubt_. 
+There's a lot that can be said about metrics, so these are the highlights about metrics that I find interesting and think are the most helpful in creating a metrics program.  Many of the ideas and all the quotes below come from Andrew Jaquith's book _Security Metrics - Replacing Fear, Uncertainty, and Doubt_. 
 
 "Good metrics facilitate discussion, insight, and analysis ..."
 
@@ -22,8 +22,10 @@ One example of security incident metrics is from Mandiant, called DRAIN CVR (Det
 ![image](https://github.com/misterjulien/detection-and-response/assets/1956879/202042b9-63f4-4589-860d-01a16ccf20a5)
 
 Not all hope is lost though.  I do think that MTTD, MTTA, and MTTR can be useful and are less ambiguous.
-* **MTTD** (Detect) - The time from when the bad thing started, until it was first looked at by a human.  It's possible something was detected right away but the alert sat in queue for hours or days before someone looked at it.  This metric can be difficult to determine.  It's not always known when the bad thing started.  The attacker might have timestomped the logs or the logs rolled before anyone was able to look at the logs.
-* **MTTA** (Analyze) - The time from when a human first looked at the alert to the time action was first taken to start remediation.  (This is assuming that all analysis is complete before remediation takes place.)  To generate this, it might just be a matter of looking at when the ticket was created, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
+* **MTTD** (Detect) - This is the time from when the bad thing started, until it was first looked at by a human.  Exec's love to ask, "Do we know when this started?" or "Why did it take so long for us to see this?".  That fact that an exec is interested in this detail, makes it interesting to us.  And if you're able to compare your detect time with the incident in question against previous incidents, you might have a better answer for the time it took to see it.  One caveat to this metric is that it can be difficult to determine.  It's not always known when the bad thing started.  For example, the attacker might have timestomped the logs or the logs rolled before anyone was able to look at the logs.  
+
+* **MTTA** (Analyze) - The time from when a human first looked at the alert to the time action was first taken to start remediation.  (This is assuming that all analysis is complete before remediation takes place.)  I say "when a human first looked" because it's possible that a ticket was generated when the alert triggered and sat for hours (or days) until someone was able to get to it.  To generate this metric, it might just be a matter of looking at when the ticket was created (if created manually) or when it was first assigned to someone, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
+
 * **MTTR** (Resolution) - The time from when a human first looked at the alert to the time the incident is fully resolved.  This can include not just remediation time, but also the time it takes to write the incident report.  I go so far as to include things after the remediation, because if the security team member is still occupied with the incident, then they're not able to look at other alerts or incidents.  To generate this, look at the time the ticket was opened until it was closed.
 
 
