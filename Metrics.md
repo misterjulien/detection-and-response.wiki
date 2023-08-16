@@ -33,7 +33,7 @@ These are more metrics that you can use to get a fuller picture of how security 
 
 **Baseline**
 
-While the metrics aren't security related bye themselves, these can be used to give context to your security metrics. 
+While the metrics aren't security related by themselves, these can be used to give context to your security metrics. 
 
 They sound easy enough to get, but can be difficult to get a precise number sometimes.  For example, your inventory system may have a list of laptops, but how many of those have accessed the corporate network or VPN in the week/30 days.  It might not be uncommon to see some laptops access the network that aren't in the inventory.
 
