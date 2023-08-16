@@ -5,14 +5,14 @@ Many of the ideas and all the quotes below come from Andrew Jaquith's book _Secu
 # What makes a good metric?
 
 A good metric should be: (p.22)
-* **Consistently measured** - wihtout subjective criteria
+* **Consistently measured** - without subjective criteria
 * **Cheap to gather** - preferrably in an automated way
 * **Expressed as a cardinal number or percentage** - not with qualitative labels like "high", "medium", and "low"
 * **Expressed using at least one unit of measure** - such as "defects", "hours", or "dollars"
 
 "The primary goal of metrics is to quantify data to facilitate insight." - Metrics shouldn't simply describe the past, but should help improve the future.
 
-"Good metrics mean something to the person looking at them." - Don't just put numbers and charts in a slide, make them mean something.  Metrics should tell a story.  
+"Good metrics mean something to the person looking at them." - Don't just put numbers and charts in a slide, make them mean something.  Metrics should tell a story. It's also helpful to report the same metrics on a regular basis (obviously with updated numbers).  If you continuously change the metrics you're showing, it can look like you're hiding something or that you don't know what you're doing. 
 
 Each metric should pass the "so what?" test - Describe to yourself the metric and then ask "so what, why does this metric matter?".  If it doesn't matter to you, it's not going to matter to the people you're presenting it to.  It's not bad to collect data on something that you haven't figured out how to use, just don't present that data until you're able to make it useful.
 
@@ -22,18 +22,20 @@ One example of security incident metrics is from Mandiant, called DRAIN CVR (Det
 ![image](https://github.com/misterjulien/detection-and-response/assets/1956879/202042b9-63f4-4589-860d-01a16ccf20a5)
 
 Not all hope is lost though.  I do think that MTTD, MTTA, and MTTR can be useful and are less ambiguous.
-* MTTD (Detect) - The time from when the bad thing started, until it was first looked at by a human.  It's possible something was detected right away but the alert sat in queue for hours or days before someone looked at it.  This metric can be difficult to determine.  It's not always known when the bad thing started.  The attacker might have timestomped the logs or the logs rolled before anyone was able to look at the logs.
-* MTTA (Analyze) - The time from when a human first looked at the alert to the time action was started to remediate.  (This is assuming that all analysis is complete before remediation takes place.)  To generate this timestamp, it might just be a matter of looking at when the ticket was created, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
-* MTTR (Resolution) - The time from when   
+* **MTTD** (Detect) - The time from when the bad thing started, until it was first looked at by a human.  It's possible something was detected right away but the alert sat in queue for hours or days before someone looked at it.  This metric can be difficult to determine.  It's not always known when the bad thing started.  The attacker might have timestomped the logs or the logs rolled before anyone was able to look at the logs.
+* **MTTA** (Analyze) - The time from when a human first looked at the alert to the time action was first taken to start remediation.  (This is assuming that all analysis is complete before remediation takes place.)  To generate this, it might just be a matter of looking at when the ticket was created, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
+* **MTTR** (Resolution) - The time from when a human first looked at the alert to the time the incident is fully resolved.  This can include not just remediation time, but also the time it takes to write the incident report.  I go so far as to include things after the remediation, because if the security team member is still occupied with the incident, then they're not able to look at other alerts or incidents.  To generate this, look at the time the ticket was opened until it was closed.
 
-***
-# Examples of Security Metrics
+
+# More Security Metrics
+
+These are more metrics that you can use to get a fuller picture of how security it doing.  Not all of these metrics will be useful in every context, but they can give you ideas about what other metrics you may want to gather.
 
 **Baseline**
 
-These can be used to give context to your security metrics. 
+While the metrics aren't security related bye themselves, these can be used to give context to your security metrics. 
 
-They sound easy enough to get, but can be difficult to get a precise number.  For example, your inventory system may have a list of laptops, but how many of those have accessed the corporate network or VPN in the week/30 days.  It might not be uncommon to see some laptops access the network that aren't in the inventory.
+They sound easy enough to get, but can be difficult to get a precise number sometimes.  For example, your inventory system may have a list of laptops, but how many of those have accessed the corporate network or VPN in the week/30 days.  It might not be uncommon to see some laptops access the network that aren't in the inventory.
 
 * Number of user accounts
 * Number of service accounts
