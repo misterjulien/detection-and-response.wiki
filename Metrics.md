@@ -5,8 +5,8 @@ There's a lot that can be said about metrics, so these are the highlights about 
 # What makes a good metric?
 
 A good metric should be: (p.22)
-* **Consistently measured** - without subjective criteria
-* **Cheap to gather** - preferrably in an automated way
+* **Consistently measured** - without subjective criteria; if you ask two different people to measure something, ideally you should get the same answer
+* **Cheap to gather** - preferrably in an automated way; if you have to manually pull data from somewhere and put it in a spreadsheet, then it's not "cheap"
 * **Expressed as a cardinal number or percentage** - not with qualitative labels like "high", "medium", and "low"
 * **Expressed using at least one unit of measure** - such as "defects", "hours", or "dollars"
 
