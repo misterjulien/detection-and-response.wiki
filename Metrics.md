@@ -17,7 +17,9 @@ A good metric should be: (p.22)
 Each metric should pass the "so what?" test - Describe to yourself the metric and then ask "so what, why does this metric matter?".  If it doesn't matter to you, it's not going to matter to the people you're presenting it to.  It's not bad to collect data on something that you haven't figured out how to use, just don't present that data until you're able to make it useful.
 
 # Security Incident Metrics
-One example 
+One example of security incident metrics is from Mandiant, called DRAIN CVR (Detect, Review, Analyze, Identify, and Notify (DRAIN), Collect, Validate, and React (CVR)).  These metrics cover the time from when a security incident happens to the time the resource is made well again.  While I like that it breaks down the various actions in the incident, I think it's overly optimistic to think that you'll be able to consistently 
+
+![image](https://github.com/misterjulien/detection-and-response/assets/1956879/202042b9-63f4-4589-860d-01a16ccf20a5)
 
 ***
 # Examples of Security Metrics
