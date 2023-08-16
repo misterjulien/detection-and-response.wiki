@@ -26,7 +26,7 @@ Not all hope is lost though.  I do think that MTTD, MTTA, and MTTR can be useful
 
 * **MTTA** (Analyze) - The time from when a human first looked at the alert to the time action was first taken to start remediation.  (This is assuming that all analysis is complete before remediation takes place.)  I say "when a human first looked" because it's possible that a ticket was generated when the alert triggered and sat for hours (or days) until someone was able to get to it.  To generate this metric, it might just be a matter of looking at when the ticket was created (if created manually) or when it was first assigned to someone, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
 
-* **MTTR** (Resolution) - The time from when a human first looked at the alert to the time the incident is fully resolved.  This can include not just remediation time, but also the time it takes to write the incident report.  I go so far as to include things after the remediation, because if the security team member is still occupied with the incident, then they're not able to look at other alerts or incidents.  To generate this, look at the time the ticket was opened until it was closed.
+* **MTTR** (Resolution) - The time from when a human first looked at the alert to the time the incident is fully resolved.  This can include not just remediation time, but also the time it takes to write the incident report.  I go so far as to include things after the remediation (like documentation), because if the security team member is still occupied with the incident, then they're not able to look at other alerts or incidents.  To generate this, look at the time the ticket was opened until it was closed.
 
 
 # More Security Metrics
