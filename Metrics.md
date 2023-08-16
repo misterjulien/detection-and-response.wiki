@@ -1,27 +1,16 @@
-Many of the ideas below come from Andrew Jaquith's book _Security Metrics - Replacing Fear, Uncertainty, and Doubt_
+Many of the ideas and all the quotes below come from Andrew Jaquith's book _Security Metrics - Replacing Fear, Uncertainty, and Doubt_. 
 
 "Good metrics facilitate discussion, insight, and analysis ..."
 
-***
-# Thoughts on Metrics
+# What makes a good metric?
 
-Characteristics of Company Operations Key Indicators:
-* Incorporate measures of time or money
-* Are well understood across the company
-* Are well understood across industries and are consistently measured
-* Are calculated mechanically
+A good metric should be: (p.22)
+* **Consistently measured** - wihtout subjective criteria
+* **Cheap to gather** - preferrably in an automated way
+* **Expressed as a cardinal number or percentage** - not with qualitative labels like "high", "medium", and "low"
+* **Expressed using at least one unit of measure** - such as "defects", "hours", or "dollars"
 
-Security leaders should be able to answer:
-* Is my security better this year?
-* What am I getting my security dollars?
-* How do I compare with my peers?
 
-***
-
-In an ideal world, cyber security should:
-* Use terms that are clear to everyone in the industry.
-* Create a set key industry standard metrics to measure basic security.  For example, warehouse turns per year for logistics.
-  * I'm not entirely sure what these should be, but I would think they'd be something similar to what a fire department or police station might use.
 
 ***
 # Examples of Security Metrics
