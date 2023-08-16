@@ -17,9 +17,14 @@ A good metric should be: (p.22)
 Each metric should pass the "so what?" test - Describe to yourself the metric and then ask "so what, why does this metric matter?".  If it doesn't matter to you, it's not going to matter to the people you're presenting it to.  It's not bad to collect data on something that you haven't figured out how to use, just don't present that data until you're able to make it useful.
 
 # Security Incident Metrics
-One example of security incident metrics is from Mandiant, called DRAIN CVR (Detect, Review, Analyze, Identify, and Notify (DRAIN), Collect, Validate, and React (CVR)).  These metrics cover the time from when a security incident happens to the time the resource is made well again.  While I like that it breaks down the various actions in the incident, I think it's overly optimistic to think that you'll be able to consistently 
+One example of security incident metrics is from Mandiant, called DRAIN CVR (Detect, Review, Analyze, Identify, and Notify (DRAIN), Collect, Validate, and React (CVR)).  These metrics cover the time from when a security incident happens to the time the resource is made well again.  While I like that it breaks down the various actions in the incident, I think it's overly optimistic to think that you'll be able to consistently get the times of each of the actions and not all actions fit so neatly in real life.  For example, it's doubtful that the security team member is going to note the time where they went from "review" to "analyze".  And the "identify" and "collect" actions are essentially just things that happen during "analyze". 
 
 ![image](https://github.com/misterjulien/detection-and-response/assets/1956879/202042b9-63f4-4589-860d-01a16ccf20a5)
+
+Not all hope is lost though.  I do think that MTTD, MTTA, and MTTR can be useful and are less ambiguous.
+* MTTD (Detect) - The time from when the bad thing started, until it was first looked at by a human.  It's possible something was detected right away but the alert sat in queue for hours or days before someone looked at it.  This metric can be difficult to determine.  It's not always known when the bad thing started.  The attacker might have timestomped the logs or the logs rolled before anyone was able to look at the logs.
+* MTTA (Analyze) - The time from when a human first looked at the alert to the time action was started to remediate.  (This is assuming that all analysis is complete before remediation takes place.)  To generate this timestamp, it might just be a matter of looking at when the ticket was created, and then see when the ticket assignment changed to another team member (for remediation, containment, etc).
+* MTTR (Resolution) - The time from when   
 
 ***
 # Examples of Security Metrics
