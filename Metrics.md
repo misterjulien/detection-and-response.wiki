@@ -10,6 +10,11 @@ A good metric should be: (p.22)
 * **Expressed as a cardinal number or percentage** - not with qualitative labels like "high", "medium", and "low"
 * **Expressed using at least one unit of measure** - such as "defects", "hours", or "dollars"
 
+"The primary goal of metrics is to quantify data to facilitate insight." - Metrics shouldn't simply describe the past, but should help improve the future.
+
+"Good metrics mean something to the person looking at them." - 
+
+Each metric should pass the "so what?" test - Describe to yourself the metric and then ask "so what, why does this metric matter?".  Metrics should tell a story.  It's not bad to collect data on something that you haven't figured out how to use, just don't present that data until you're able to make it useful.
 
 
 ***
