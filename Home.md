@@ -1,7 +1,7 @@
 # Cyber Detection And Response
 This wiki is my brain dump for all things related to Cyber Detection and Response.  
 
-## Writing Security Detections
+## [Writing Security Detections](https://github.com/misterjulien/detection-and-response/wiki/Writing-Security-Detections)
 ## Playbooks
 ## Operationalizing Detections
 ## Self-Service Alerts
@@ -11,5 +11,5 @@ This wiki is my brain dump for all things related to Cyber Detection and Respons
 ## Automatic Enrichment
 ## Source Control and Integrity
 ## [Metrics](https://github.com/misterjulien/detection-and-response/wiki/Metrics)
-
+## White Glove Response
 
