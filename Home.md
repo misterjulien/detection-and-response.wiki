@@ -1,43 +1,8 @@
 # Cyber Detection And Response
 This wiki is my brain dump for all things related to Cyber Detection and Response.  
 
-# Writing Security Detections
-This section covers how to write a detection and what needs to go with it.
-
-## What to Alert on?
-Before you can write a detection, you need to know what you need to detect on.  Detection ideas can come from many places ... recent incidents, red team exercises, threat intel, etc. and should cover threat surfaces, malicous activity, and risky actions.
-
-If you're starting from scratch, create detections on high-fidelity known-bad activity where if the activity happens it's always (or at least almost always) malicious. Examples of this include, powershell scripts in Windows registry run keys, running keyloggers, and malware signatures.
-
-Once the known-bad activity is covered, create detections where the activity is most likey malicious except for certain users or hosts.  An example of this is granting admin access to a user account, unless it was granted by a certain account from a certain host.
-
-### Suggestions
-Here are some suggestions for what to detect on.
-* Out of the box offensive tools like Cobalt Strike and Metasploit.  Alert on the file hash or default user-agent.  (Advanced attackers will probably change the tool (ie - recompile) but they might not, and this is would be an easy win.)
-* State changes like account creation/deactivation/re-activation/deleted or new startup added (Windows currentversion/run or Mac LaunchAgents)
-
-### Beware of the Good Idea Fairy
-Occasionally someone will come up with a "great idea" for a detection.  It could be something that produces alerts but are 100% of the time false positive, or no one has any idea how to respond to the alert but you'll "know it when you see it".  These detections often cause more headache than they're worth and cause frustration to your responders and hurt morale.
-  
-If you run into this, one way to defeat the Good Idea Fairy is to ask questions about why it's needed, how to detect it, is it actually detecting something bad or just something risky, how would someone respond to it, etc.  Hopefully answering these question will help them realize their mistake or refine the detection so that it's much better.  Occasionally someone higher up the chain will be the Good Idea Fairy.  If this is the case, you may need to just run with it until they come to their senses or just don't care about it anymore.
-
-Don't be too hard on Good Idea Fairies.  We've all been one and probably will be one in the future. 
-
-## Basic elements of the Detection
-These are some basic elements that each detection should have:
-* Description of what the detection is actually looking for, including where the telemetry is coming from and when it might be a false positive.
-* Unique name and identifier. (see below for details)  The name should be descriptive so that it's immediately understandable what it's detecting on.
-* The author or/and who is the POC for questions about the detection.
-* A link to the playbook.  (see below for details)
-
-## Unique Identifiers
-Each detection should have a unique identifier so that if/when a similar detection is created it's easier to distinguish between them.  It's best to add the ID to the beginning of the detection name.  The ID can be something as simple as just an incrementing number or something like the Mitre ATT&CK technique and an incrementing number (eg - T1078-001).  (If possible, give all the unique IDs the same number of characters, like "00001" so that sorting and searching is made easier.)
-
-
-# Playbooks
-
-
-
+## Writing Security Detections
+## Playbooks
 ## Operationalizing Detections
 ## Self-Service Alerts
 ## Automate that the Detections Still Work
@@ -45,7 +10,6 @@ Each detection should have a unique identifier so that if/when a similar detecti
 ## Detection Frequency
 ## Automatic Enrichment
 ## Source Control and Integrity
-
 ## [Metrics](https://github.com/misterjulien/detection-and-response/wiki/Metrics)
 
 
