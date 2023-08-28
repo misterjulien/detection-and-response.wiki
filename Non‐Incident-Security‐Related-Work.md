@@ -4,6 +4,7 @@ The SOC needs to know what its sister security teams do and how they prefer to b
 
 Examples of non-incident security-related work for a SOC:
 * Question from employee about whether they can install a specific application.
+
 TODO: Add more examples.
 
  
