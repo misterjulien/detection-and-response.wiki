@@ -28,11 +28,11 @@ When performing an action, there are sometimes secondary effects that need to be
 Just because you think an action will have a certain effect doesn't necessarily mean it will actually have that effect.  For example, if you assume that changing a user's password will disconnect them from the VPN, test out that theory before declaring that it will have that effect.
 
 ## Training
-Security team's IADs need to be trained often, but they don't need to be trained all at once.  It's important that security members have the muscle memory of doing the action and the confidence that the action will work.  Training can be easily done during a brown-bag lunch session, and can be done by anyone on the team.  (This is a great way to for security members to get some leadership experience.)
+During an incident is not a great time to be doing something for the first time.
+
+Security team's IADs need to be trained often, although they don't need to be trained all at once.  It's important that security members have the muscle memory of doing the action and the confidence that the action will work.  Training can be easily done during a brown-bag lunch session, and can be done by anyone on the team.  (This is a great way to for security members to get some leadership experience.)
 
 If might seem daunting to try to train on all the IADs that your team might do.  To keep from getting overwhelmed, pick the top 10 IADs the the security team should know and train on these.  It's important that security members should know how to do routine actions without having to think about what to do, but if there's something that is rarely performed and a security member fumbles the action, it's probably something that is forgivable. 
-
-And remember this: during an incident is not a great time to be doing something for the first time.
 
 ## Examples
 Some examples of IADs for security teams are:
