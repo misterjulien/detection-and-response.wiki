@@ -1,6 +1,8 @@
-The US Army has the concept of Immediate Action Drills (IAD), these are simple courses of action for specific situations.  IADs are meant to be simple so that they are easily understood and easily trained for.  For example, when an M-16 misfires, a soldier can perform the IAD of SPORTS.  **S**lap - the magazine, **P**ull - the charging handle, **O**bserve - the chamber for obstructions, **R**elease - the charging handle, **T**ap - the forward assist, **S**queeze - the trigger.  In most situations, performing SPORTS is enough to correct the misfire.  SPORTS is something that is easy to remember and can be taught in less than 15 minutes, and it should be something that can be done without thinking about in a high-stress situation.
+The US Army (and other organizations too) has what are called Immediate Action Drills (IAD). These involve a programmed sequence of actions performed in response to a predetermined trigger. So essentially, they are short tasks that can be performed in a variety of contexts. There might be any number of reasons to perform the task, but the IAD is always done the same way.  For example, when an M-16 misfires, a soldier can perform the IAD of SPORTS.  **S**lap - the magazine, **P**ull - the charging handle, **O**bserve - the chamber for obstructions, **R**elease - the charging handle, **T**ap - the forward assist, **S**queeze - the trigger.  In most situations, performing SPORTS is enough to correct the misfire.  SPORTS is something that is easy to remember and can be taught in less than 15 minutes, and it should be something that can be done without thinking about in a high-stress situation.
 
 The same way that IADs are used in the military, they can be used for security teams.  There are an abundant amount of actions that might be needed during an incident and knowing how to do them quickly and correctly is important.
+
+These IADs can be taught to any member of the security team from junior to very senior. Ideally, they can be taught very quickly and even possibly automated.
 
 ## Writing the procedure
 The IAD procedure needs to be simple, concise, and easily understood.  If the procedure starts to get long, consider breaking the IAD up into multiple IADs.
@@ -15,6 +17,8 @@ The action needs to be well thought through.  It might need to be reviewed by IT
 * Does anyone need to be notified of the change? (CISO, CIO, Eng director, etc)
 * What information is needed to make the change? needed for the ticket?
 * What follow up is needed?  (post-mortem, change pullback, security review, automation review, etc)
+
+If possible, include a scenario for each task. For example, "We might need to drop someone's VPN connection when ...".
 
 Knowing these things and crafting the IAD procedure can save time, headaches, and maybe even your job.
 
