@@ -1,7 +1,7 @@
 This wiki is my brain dump for all things related to Cyber Detection and Response.  
 
 ## [Writing Security Detections](https://github.com/misterjulien/detection-and-response/wiki/Writing-Security-Detections)
-## Playbooks
+## [Playbooks](https://github.com/misterjulien/detection-and-response/wiki/Playbooks)
 ## [Operationalizing Detections](https://github.com/misterjulien/detection-and-response/wiki/Operationalizing-Detections)
 ## Self-Service Alerts
 ## [Incident Tickets](https://github.com/misterjulien/detection-and-response/wiki/Incident-Tickets)
