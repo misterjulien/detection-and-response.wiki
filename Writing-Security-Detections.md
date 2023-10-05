@@ -34,3 +34,8 @@ There are two pieces of documentation that are vital for each detection, a ticke
 
 The playbook is one of those things that often gets overlooked and underdeveloped.  It simply says how to respond to the alert.  Without a playbook it's anyone's guess what exactly needs to get done for the alert.  Maybe one analyst will basicly ignore it (afterall, if it was important someone would have written a playbook) and another analyst will get their hair on fire and get everyone spun up about it.  Much can be said on this, so make sure to check out the Playbook page (when it gets written).
 
+# Detection Best Practices
+* As much as possible, have consistent fields in your alert output.  eg - time, description, severity, etc.
+* Have a standard taxonomy for your field names.  Instead of having "src", "srcIP", "src_ip", "sourceIp", etc, come up with a single field name to use.
+* Create a review process where a peer (or team of peers) reviews the detection.  This can include people from other teams that might take action on the alert.
+
