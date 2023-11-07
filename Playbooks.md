@@ -80,6 +80,8 @@ NOTE: If you need to point something out or make a comment, make is a separate n
 
 
 # Checklist when creating/reviewing the runbook procedure 
+These are some things that the author of the playbook and the playbook reviewer can check before publishing the playbook.  This list is not comprehensive, so you'll want to add other checks to fit your environmnet.
+
 * Do the Objective, Event Description, and Points of Contact sections make sense?
 * Are points of contact (POCs) specifically named and channel named for where to contact them?
 * Do the SIEM queries work and do they provide needed info for the alert?
