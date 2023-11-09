@@ -13,16 +13,16 @@ An analyst needs to focus on analyzing and not get lost in the maze of security 
 Balancing just the right amount details to put into a playbook can be tricky.  I've seen some playbooks that essentially say "Go investigate this" and other playbooks that are written like a 10-page treatise.  If there's not enough detail, then the playbook can't be performed.  If there's too much detail, then analysts are likely to get lost in the minutiae.  As Albert Einstein said, "Everything should be made as simple as possible, but not simpler".  Below are some suggestions of how to get the right amount of detail.
 
 # Guidelines
-Analysts should follow the runbook, or the runbook should follow the analyst.
-* If the analyst and the runbook are not in sync, then one or both needs to change.
+**Analysts should follow the playbook, or the playbook should follow the analyst.**
+* If the analyst and the playbook are not in sync, then one or both needs to change.
 
-Runbooks should be frictionless, explicit, concise, and easy to revise. 
-* Frictionless - Make it easy for the analyst to follow the procedure.  When mentioning a tool, web page, etc, provide a link that takes the analyst to it.  We don't want analysts taking time to find a link to a webpage or trying to figure out who to contact.
-* Explicit - Use language that says precisely what the analyst should do. 
+Playbooks should be **frictionless**, **explicit**, **concise**, and **easy to revise**. 
+* **Frictionless** - Make it easy for the analyst to follow the procedure.  When mentioning a tool, web page, etc, provide a link that takes the analyst to it.  We don't want analysts taking time to find a link to a webpage or trying to figure out who to contact.
+* **Explicit** - Use language that says precisely what the analyst should do. 
   * Start procedure lines with action verbs, for example "Click on ...", "Remove the ...", "Locate the ...".  Avoid phrases like "feel free to", "You might want to", etc. 
   * Be more prescriptive than descriptive.   For example, "Click on X.  Hover over Y.  Copy Z." rather than "On the right side of the screen under the three bars click on X.  Once you get to the next page, you should see Y around the middle of page.  You can hover over Y to see the value of Z.  You'll want to copy Z."
   * Replace pronouns with specific nouns.  For example, "Find the user and their manager and contact them." is more clear as "Find the user and their manager and then contact the manager."
-* Concise - Write the runbook clearly, with minimal wordiness. 
+* **Concise** - Write the playbook clearly, with minimal wordiness. 
   * Each line in the procedure should have an action item for the analyst to do.
   * Write one action per line, rather than multiple actions in a line.    
   * For example, change this:
@@ -35,7 +35,7 @@ Runbooks should be frictionless, explicit, concise, and easy to revise.
 1. Close the alert, if the ticket is approved.
 1. Post a message in #some-channel, if there is no ticket or it is not approved.
 
-  * Easy to Revise - Creating and updating runbooks should be democratized, so that even new analysts feel empowered to update them as needed.
+  * **Easy to Revise** - Creating and updating playbooks should be democratized, so that even new analysts feel empowered to update them as needed.
 
 Provide direction on what to do for each possible outcome
 * Whether it's false positive, malicious, or somewhere in between.
@@ -57,7 +57,7 @@ This is an example format of a playbook.  There is no one right format for playb
 This section is a concise summarization of the Investigate and Actions sections.  The audience for this section is the SOC analyst who is familiar with the event but maybe hasn't worked it in a while, and just needs a quick refresher, rather than having to read through the entire Incident Procedure section. This can be a short paragraph or simply a few bullet points.
 
 ### Objective
-Say why we have this runbook and the potential impact if this goes undetected and/or how it could contribute to malicious activity.
+Say why we have this playbook and the potential impact if this goes undetected and/or how it could contribute to malicious activity.
 
 ### Event Description
 This is a short description of what triggers the alert.
@@ -79,14 +79,14 @@ NOTE: If you need to point something out or make a comment, make is a separate n
 <query2, with description of what it does>
 
 
-# Checklist when creating/reviewing the runbook procedure 
+# Checklist when creating/reviewing the playbook procedure 
 These are some things that the author of the playbook and the playbook reviewer can check before publishing the playbook.  This list is not comprehensive, so you'll want to add other checks to fit your environmnet.
 
 * Do the Objective, Event Description, and Points of Contact sections make sense?
 * Are points of contact (POCs) specifically named and channel named for where to contact them?
 * Do the SIEM queries work and do they provide needed info for the alert?
 * Do all tools and/or docs mentioned have links to them?
-* Are all acronyms spelled out somewhere in the runbook?
+* Are all acronyms spelled out somewhere in the playbook?
 * For the Investigation section:
   * Do the procedures say what information to gather and/or compare against?
   * Are there analysis criteria to help define the various situations?  (What are some of the various scenarios this could trigger on?)
@@ -98,7 +98,7 @@ These are some things that the author of the playbook and the playbook reviewer 
   * Are there escalation criteria to help define when to escalate?
   * Do the procedures say who (person or role) to escalate to?
   * Do the procedures say what the escalatee needs to do once the alert is escalated?
-  * For non-SOC teams mentioned in the runbook, have you discussed with them what their response is/should be and what their expectations are 
+  * For non-SOC teams mentioned in the playbook, have you discussed with them what their response is/should be and what their expectations are 
  They might have different procedures than what you expect and/or different expectations (eg - how long to respond, what the required response is, etc)
 
 
