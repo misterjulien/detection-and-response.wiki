@@ -1,5 +1,5 @@
 # Incident Tickets
-Tickets are paperwork.  They're no fun to write.  Without them you can "move fast and break things", but good ticketing can help you get to that next level of maturity.  They're useful for compliance, audits, metrics, and more.
+Tickets are paperwork.  They're not the most fun thing to write.  Without them you can "move fast and break things", but good ticketing can supercharge your maturity.  They're useful for more than just compliance, audits, and metrics.
 
 Tickets are usually created in a system like Jira or ServiceNow.  Although, if you're on a tight budget, Excel can be used, but it's fraught with dangers.  (Too easy to change data, too easy to entirely delete data or the entire spreadsheet, etc)  Ideally, you'd want the ticketing system to tie into automation, but that's a discussion for another place.
 
