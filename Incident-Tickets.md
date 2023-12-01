@@ -69,9 +69,9 @@ I like to categorize incidents (mostly) based on the component affected.  I find
 * **Internal Request (HR/Legal)**
   * Request from HR or Legal to investigate something
 * **Policy**
-  * VPN Connection from Non-Approved Location
-  * Lightbox Break Glass Access
-  * Emergency Break-Glass VPN Activity
+  * VPN connection from non-approved Location
+  * Production cloud break glass access
+  * Emergency break-glass VPN activity
 * **Security Event - Misc**
   * Any security event that does not fit in these Types.
 * **Stolen/Lost Device**
