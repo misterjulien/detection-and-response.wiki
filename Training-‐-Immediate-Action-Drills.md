@@ -17,6 +17,7 @@ The action needs to be well thought through.  It might need to be reviewed by IT
 * Does anyone need to be notified of the change? (CISO, CIO, Eng director, etc)
 * What information is needed to make the change? needed for the ticket?
 * What follow up is needed?  (post-mortem, change pullback, security review, automation review, etc)
+* Has the task ever been done before?  (eg - Could rotating a secret cause various unknown outages?)
 
 If possible, include a scenario for each task. For example, "We might need to drop someone's VPN connection when ...".
 
@@ -36,7 +37,7 @@ During an incident is not a great time to be doing something for the first time.
 
 Security team's IADs need to be trained often, although they don't need to be trained all at once.  It's important that security members have the muscle memory of doing the action and the confidence that the action will work.  Training can be easily done during a brown-bag lunch session, and can be done by anyone on the team.  (This is a great way to for security members to get some leadership experience.)
 
-If might seem daunting to try to train on all the IADs that your team might do.  To keep from getting overwhelmed, pick the top 10 IADs the the security team should know and train on these.  It's important that security members should know how to do routine actions without having to think about what to do, but if there's something that is rarely performed and a security member fumbles the action, it's probably something that is forgivable. 
+It might seem daunting to try to train on all the IADs that your team might do.  To keep from getting overwhelmed, pick the top 10 IADs the the security team should know and train on these.  It's important that security members should know how to do routine actions without having to think about what to do, but if there's something that is rarely performed and a security member fumbles the action, it's probably something that is forgivable. 
 
 ## Examples
 Some examples of IADs for security teams are:
@@ -72,4 +73,6 @@ Some examples of IADs for security teams are:
 * Terminate a Slack session
 * Get info on IP address
 * Find a laptop's owner
+* Rotate cloud/app API token
+* Terminate cloud/app session token
 
