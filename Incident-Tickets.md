@@ -32,7 +32,7 @@ I've found that a handful of simple status codes is the easiest to work with.  P
 ## Categories
 There are a couple industry standard incident categories that get talked about a lot, but I prefer to steer clear of them.  [NIST SP 800-61](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf) has External/Removable media, Attrition, Web, Email, etc (which I find that an incident could easily fit in multiple of these categories) and [FIRST](https://www.first.org/resources/guides/csirt_case_classification.html) has Denial of Service, Forensics, Compromised Information, Unlawful Activity, Internal Hacking, External Hacking, Malware, etc (where only a few categories would be used for most incidents).
 
-I like to categorize incidents (mostly) based on the component affected.  I find that it's less prone to mis-categorization.  These are some of the categories and example I find work best.
+I like to categorize incidents (mostly) based on the component affected.  I find that it's less prone to mis-categorization.  These are some of the categories and examples I find work best.
 * **Access**
     * Sailpoint/Okta/AD requests
 * **Account**
